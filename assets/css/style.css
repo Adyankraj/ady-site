@@ -80,6 +80,7 @@ body {
   z-index: 0;
   display: block;
   background: #060403;
+  pointer-events: none;
 }
 #orbit {
   position: fixed;

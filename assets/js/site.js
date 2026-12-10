@@ -23,42 +23,40 @@
 /* ---------- Langue : celle de l'appareil, ou le choix FR/EN du visiteur ---------- */
 var T = {
   en: {
-    title: "The shop opens soon.",
-    lede: "Original paintings and limited prints. Leave your details and be the first to know when the doors open.",
+    title: "",
+    lede: "Something is taking root.",
     email: "Email",
     emailPh: "you@email.com",
     phone: "Phone",
     optional: "(optional)",
     consent:
-      "By signing up, you agree to receive news from Ady Ankraj about the opening and new works. Unsubscribe anytime.",
-    cta: "Be notified",
-    invite: "Be notified",
+      "By leaving your email, you agree to receive news from Ady Ankraj. Unsubscribe anytime.",
+    cta: "Enter",
+    invite: "Be among the first",
     sms: "Also by text message",
-    thanks: "You'll be notified.",
-    docTitle: "Ady Ankraj · Original paintings and limited prints",
-    metaDesc:
-      "Ady Ankraj is a painter. The shop for original paintings and limited prints opens soon: leave your email to be told first.",
+    thanks: "You'll be among the first.",
+    docTitle: "Ady Ankraj",
+    metaDesc: "Something is taking shape.",
     demo: "Preview: nothing is sent yet.",
     errEmail: "Please check your email address, for example name@example.com.",
     errPhone:
       "The phone number can only contain digits. You can also leave it empty.",
   },
   fr: {
-    title: "La boutique ouvre bientôt.",
-    lede: "Toiles originales et tirages limités. Laissez vos coordonnées pour être prévenu·e en premier de l'ouverture.",
+    title: "",
+    lede: "Quelque chose s'ancre.",
     email: "E-mail",
     emailPh: "vous@email.com",
     phone: "Téléphone",
     optional: "(facultatif)",
     consent:
-      "En vous inscrivant, vous acceptez de recevoir des nouvelles d'Ady Ankraj sur l'ouverture et les nouvelles œuvres. Désinscription possible à tout moment.",
-    cta: "Être prévenu·e",
-    invite: "Être prévenu·e",
+      "En laissant votre e-mail, vous acceptez de recevoir des nouvelles d'Ady Ankraj. Désinscription possible à tout moment.",
+    cta: "Entrer",
+    invite: "Soyez des premiers",
     sms: "Aussi par SMS",
-    thanks: "Vous serez prévenu·e.",
-    docTitle: "Ady Ankraj · Toiles originales et tirages limités",
-    metaDesc:
-      "Ady Ankraj est peintre. La boutique de toiles originales et de tirages limités ouvre bientôt : laissez votre e-mail pour être prévenu·e en premier.",
+    thanks: "Vous serez des premiers.",
+    docTitle: "Ady Ankraj",
+    metaDesc: "Quelque chose s'ancre.",
     demo: "Aperçu : rien n'est envoyé pour l'instant.",
     errEmail: "Vérifiez votre adresse e-mail, par exemple nom@exemple.com.",
     errPhone:

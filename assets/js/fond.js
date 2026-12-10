@@ -170,7 +170,7 @@
     /* dérive continue vers la droite : forte au début, puis lente mais jamais arrêtée */
     var sC =
       window.__introStart != null
-        ? Math.max(0, (t - window.__introStart - 1000) / 1000)
+        ? Math.max(0, (t - window.__introStart - 250) / 550)
         : 0;
     if (reduce) sC = 40;
     var camPx =
@@ -199,7 +199,7 @@
     var px = lightX + W * 0.01 * Math.sin(s * 1.6),
       py = H * (0.24 + 0.015 * Math.cos(s * 1.1));
     var since = window.__introStart != null ? t - window.__introStart : 1e9;
-    var k = Math.min(1, Math.max(0, (since - 1100) / 1800));
+    var k = Math.min(1, Math.max(0, (since - 250) / 1100));
     k = k * k * (3 - 2 * k);
     var cx = W * 0.5 + (px - W * 0.5) * k,
       cy = H * 0.5 + (py - H * 0.5) * k + bob * H * 0.006;
