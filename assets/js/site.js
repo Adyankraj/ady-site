@@ -24,19 +24,20 @@
 var T = {
   en: {
     title: "",
-    lede: "Something is taking root.",
+    lede: "Original paintings and limited prints. Leave your details and be the first to know when the doors open.",
     email: "Email",
     emailPh: "you@email.com",
     phone: "Phone",
     optional: "(optional)",
     consent:
-      "By leaving your email, you agree to receive news from Ady Ankraj. Unsubscribe anytime.",
-    cta: "Enter",
-    invite: "Be among the first",
+      "By signing up, you agree to receive news from Ady Ankraj about the opening and new works. Unsubscribe anytime.",
+    cta: "Be notified",
+    invite: "Be notified",
     sms: "Also by text message",
-    thanks: "You'll be among the first.",
+    thanks: "You'll be notified.",
     docTitle: "Ady Ankraj",
-    metaDesc: "Something is taking shape.",
+    metaDesc:
+      "Ady Ankraj is a painter. Original paintings and limited prints — leave your email to be told first.",
     demo: "Preview: nothing is sent yet.",
     errEmail: "Please check your email address, for example name@example.com.",
     errPhone:
@@ -44,19 +45,20 @@ var T = {
   },
   fr: {
     title: "",
-    lede: "Quelque chose s'ancre.",
+    lede: "Toiles originales et tirages limités. Laissez vos coordonnées pour être prévenu·e en premier·ère de l'ouverture.",
     email: "E-mail",
     emailPh: "vous@email.com",
     phone: "Téléphone",
     optional: "(facultatif)",
     consent:
-      "En laissant votre e-mail, vous acceptez de recevoir des nouvelles d'Ady Ankraj. Désinscription possible à tout moment.",
-    cta: "Entrer",
-    invite: "Soyez des premiers",
+      "En vous inscrivant, vous acceptez de recevoir des nouvelles d'Ady Ankraj sur l'ouverture et les nouvelles œuvres. Désinscription possible à tout moment.",
+    cta: "Être prévenu·e",
+    invite: "Être prévenu·e",
     sms: "Aussi par SMS",
-    thanks: "Vous serez des premiers.",
+    thanks: "Vous serez prévenu·e.",
     docTitle: "Ady Ankraj",
-    metaDesc: "Quelque chose s'ancre.",
+    metaDesc:
+      "Ady Ankraj est peintre. Toiles originales et tirages limités — laissez votre e-mail pour être prévenu·e en premier·ère.",
     demo: "Aperçu : rien n'est envoyé pour l'instant.",
     errEmail: "Vérifiez votre adresse e-mail, par exemple nom@exemple.com.",
     errPhone:

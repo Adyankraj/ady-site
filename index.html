@@ -90,7 +90,10 @@
       </header>
 
       <main>
-        <p class="lede" data-i18n="lede">Something is taking shape.</p>
+        <p class="lede" data-i18n="lede">
+          Original paintings and limited prints. Leave your details and be the
+          first to know when the doors open.
+        </p>
 
         <form
           id="form"
@@ -106,7 +109,7 @@
           <p hidden>
             <label>Ne pas remplir <input name="bot-field" /></label>
           </p>
-          <p class="invite__kicker" data-i18n="invite">Be among the first</p>
+          <p class="invite__kicker" data-i18n="invite">Be notified</p>
           <label class="sr" for="email" data-i18n="email">Email</label>
           <div class="capsule capsule--main">
             <input
@@ -181,16 +184,26 @@
           </div>
           <p id="err" class="err" role="alert" aria-live="polite"></p>
           <p class="fine" data-i18n="consent">
-            By leaving your email, you agree to receive news from Ady Ankraj.
-            Unsubscribe anytime.
+            By signing up, you agree to receive news from Ady Ankraj about the
+            opening and new works. Unsubscribe anytime.
           </p>
         </form>
       </main>
 
       <footer>
         <nav aria-label="Social">
-          <a href="https://instagram.com/adyankraj">Instagram</a>
-          <a href="https://tiktok.com/@adyankraj">TikTok</a>
+          <a href="https://instagram.com/adyankraj" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20">
+              <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+              <circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.4"/>
+              <circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/>
+            </svg>
+          </a>
+          <a href="https://tiktok.com/@adyankraj" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20">
+              <path d="M13.2 3.2v10.9a3 3 0 1 1-2.4-2.94v2.2a1 1 0 1 0 .9 1V3.2h1.5a4.4 4.4 0 0 0 3.9 3.9v1.5a5.9 5.9 0 0 1-3.9-1.45Z" fill="currentColor"/>
+            </svg>
+          </a>
         </nav>
         <span>© 2026 Ady Ankraj · @adyankraj</span>
         <p class="demo" data-i18n="demo">Preview: nothing is sent yet.</p>
