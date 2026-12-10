@@ -365,24 +365,29 @@ header {
   pointer-events: none;
 }
 .intro header img {
-  animation: arrive 1.4s cubic-bezier(0.65, 0, 0.35, 1) 0.05s both;
+  animation: arrive 3.1s cubic-bezier(0.65, 0, 0.35, 1) 0.2s both;
 }
 .intro header .word,
 .intro main,
 .intro footer,
 .intro .lang {
-  animation: fadein 0.5s cubic-bezier(0.23, 1, 0.32, 1) 0.9s both;
+  animation: fadein 0.6s cubic-bezier(0.23, 1, 0.32, 1) 2.2s both;
 }
 @keyframes arrive {
   0% {
     opacity: 0;
-    filter: blur(18px);
-    transform: translate(var(--dx, 0), var(--dy, 0)) scale(1.7);
+    filter: blur(20px);
+    transform: translate(var(--dx, 0), var(--dy, 0)) scale(1.72);
   }
-  40% {
-    opacity: 0.5;
-    filter: blur(5px);
-    transform: translate(var(--dx, 0), var(--dy, 0)) scale(1.58);
+  18% {
+    opacity: 1;
+    filter: blur(2px);
+    transform: translate(var(--dx, 0), var(--dy, 0)) scale(1.66);
+  }
+  55% {
+    opacity: 1;
+    filter: blur(0);
+    transform: translate(var(--dx, 0), var(--dy, 0)) scale(1.6);
   }
   100% {
     opacity: 1;
@@ -400,7 +405,7 @@ header {
 }
 /* la signature flotte, comme en apesanteur */
 .intro header {
-  animation: float 8s ease-in-out 1.6s infinite;
+  animation: float 8s ease-in-out 3.3s infinite;
 }
 @keyframes float {
   0%,
